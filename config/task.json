@@ -1,0 +1,8 @@
+{
+  "num_cards": 4,
+  "shard_size": 2,
+  "learning_rate": 0.1,
+  "initial_weights": {
+    "values": [1.0, 2.0, 3.0, 4.0]
+  }
+}
